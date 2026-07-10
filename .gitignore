@@ -1,0 +1,13 @@
+# Local build tooling — contains local paths / ima KB id, not needed on the site
+ima_backup.sh
+tts_helper.py
+build_lesson.py
+
+# Source data + trackers — the site serves prebuilt HTML, not these
+_data/
+进度追踪.md
+学习路线图.md
+
+# OS noise
+.DS_Store
+Thumbs.db

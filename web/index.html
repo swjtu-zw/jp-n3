@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>日语 N3 冲刺 · 每日学习</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="topbar">
+  <span class="home">📚 日语学习中心</span>
+  <span class="tts-controls"><button id="rateBtn" class="rate">速度: 常速</button></span>
+</header>
+<main class="home">
+  <h1>日语 N3 冲刺</h1>
+  <div class="sub">《新版中日交流标准日本语》· 每天 1 课 · 点击任意 🔊 即可发音</div>
+  <div class="grid">
+    <a class="tile" href="lessons/Day01_L1_2026-07-09.html">
+      
+      <div class="d">Day 1</div>
+      <div class="l">L1</div>
+      <div class="t">李さんは 中国人です</div>
+      <div class="t">判断句 · 国籍职业</div>
+    </a>
+    <a class="tile latest" href="lessons/Day02_L2_2026-07-10.html">
+      <span class="tag">最新</span>
+      <div class="d">Day 2</div>
+      <div class="l">L2</div>
+      <div class="t">これは 本です</div>
+      <div class="t">指示代词 · の（所属）</div>
+    </a>
+  </div>
+  <div class="howto">
+    <b>怎么用：</b>
+    <ol>
+      <li>点开当天课程，<b>点任意句子或单词上的 🔊</b> 即可听发音（手机端 Chrome / Safari 都支持）。</li>
+      <li>右上角可切换 <b>常速 / 慢速</b> 跟读。</li>
+      <li>想随时学：手机浏览器打开本页 → 点「分享 / 添加到主屏幕」，就能像 App 一样放在桌面。</li>
+      <li>真人语音（Nanami）在「🎧 语音跟读」里整段播放。</li>
+    </ol>
+  </div>
+  <div class="footer">已学 2 天 · 目标 60 天达到 N3</div>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function(){});
+    });
+  }
+</script>
+</body>
+</html>
